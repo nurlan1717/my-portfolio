@@ -7,10 +7,13 @@ import projectData from '@/data/projects-data.json'
 import WindowLeftMenu from '@/components/Windows/WindowLeftMenu.vue'
 import GameverseContent from '@/components/Windows/MyProjects/GameverseContent.vue'
 import MasteruniContent from '@/components/Windows/MyProjects/MasteruniContent.vue'
+import MasteruniCommunityContent from '@/components/Windows/MyProjects/MasteruniCommunityContent.vue'
 import AzmiuContent from '@/components/Windows/MyProjects/AzmiuContent.vue'
+import AzmiumitContent from '@/components/Windows/MyProjects/AzmiumitContent.vue'
 import CpyContent from '@/components/Windows/MyProjects/CpyContent.vue'
 import TechguardContent from '@/components/Windows/MyProjects/TechguardContent.vue'
 import ContheronContent from '@/components/Windows/MyProjects/ContheronContent.vue'
+import AvestatContent from '@/components/Windows/MyProjects/AvestatContent.vue'
 
 const props = defineProps({
   leftMenuType: String
@@ -75,10 +78,13 @@ const closeAllProjects = () => {
 const componentMap = {
   GameverseContent,
   MasteruniContent,
+  MasteruniCommunityContent,
   AzmiuContent,
+  AzmiumitContent,
   CpyContent,
   TechguardContent,
-  ContheronContent
+  ContheronContent,
+  AvestatContent
 }
 
 // Computed property that returns the component object based on the componentName of the selected project

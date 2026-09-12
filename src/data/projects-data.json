@@ -95,6 +95,51 @@
           "componentName": "ContheronContent",
           "isFocus": false,
           "isActive": false
+        },
+        {
+          "name": "MasterUni Community",
+          "icon": "projects/folder-techguard-icon.ico",
+          "title": {
+            "en": "MasterUni Community - Educational Social Platform",
+            "az": "MasterUni Community - Təhsil və Sosial İcma Platforması"
+          },
+          "date": {
+            "en": "2025 - Current",
+            "az": "2025 - Aktual"
+          },
+          "componentName": "MasteruniCommunityContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "AzMİU MİT Qeydiyyat",
+          "icon": "projects/folder-techguard-icon.ico",
+          "title": {
+            "en": "AzMIU MIT Faculty - Student Registration Portal",
+            "az": "AzMİU MİT Fakültəsi - Tələbə Qeydiyyat Portalı"
+          },
+          "date": {
+            "en": "2026",
+            "az": "2026"
+          },
+          "componentName": "AzmiumitContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Avestat",
+          "icon": "projects/folder-techguard-icon.ico",
+          "title": {
+            "en": "Avestat - Premier Service Marketplace",
+            "az": "Avestat - Xidmət Marketplace Platforması"
+          },
+          "date": {
+            "en": "2026",
+            "az": "2026"
+          },
+          "componentName": "AvestatContent",
+          "isFocus": false,
+          "isActive": false
         }
       ]
     }

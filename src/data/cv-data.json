@@ -2,9 +2,14 @@
   "az": {
     "education": [
       {
-        "degree": "Azərbaycan Memarlıq və İnşaat Universiteti",
-        "institution": "Informasiya Təhlükəsizliyi",
-        "year": "2022 - 2026"
+        "degree": "Bakı Ali Neft Məktəbi",
+        "institution": "Layihələrin İdarə Edilməsi (Project Management)",
+        "year": "2026 - 2028"
+      },
+      {
+        "degree": "Div Academy",
+        "institution": "Kiber Təhlükəsizlik",
+        "year": "2025 - 2026"
       },
       {
         "degree": "Code Academy",
@@ -12,40 +17,49 @@
         "year": "2024 - 2025"
       },
       {
-        "degree": "Div Academy",
-        "institution": "Kiber Təhlükəsizlik",
-        "year": "2025 - 2026"
+        "degree": "Azərbaycan Memarlıq və İnşaat Universiteti",
+        "institution": "İnformasiya Təhlükəsizliyi (Bakalavr)",
+        "year": "2022 - 2026"
       }
     ],
     "workExperience": [
       {
-        "jobTitle": "Founder & Lead Developer",
+        "jobTitle": "CIO | Startup",
+        "company": "ConTheron",
+        "year": "Noyabr 2025 - Avqust 2026",
+        "responsibilities": [
+          "Real-time işçi monitorinqi və sensor inteqrasiyası",
+          "Next.js və WebSocket əsaslı Full-Stack sistem",
+          "İnkubasiya proqramı qalibi"
+        ]
+      },
+      {
+        "jobTitle": "Founder & CEO",
         "company": "MasterUni",
-        "year": "Iyul - Hazırda",
+        "year": "İyul 2025 - Avqust 2026",
         "responsibilities": [
-          "Startap",
-          "Təhsil Platforması",
-          "Full-Stack Veb Sayt"
+          "Universitet və ixtisas seçim platforması",
+          "Bal təhlili və qəbul proqnozlaşdırıcısı",
+          "Full-Stack memarlıq və idarəetmə"
         ]
       },
       {
-        "jobTitle": "CİO & Full-Stack Web Developer",
-        "company": "Contheron",
-        "year": "Noyabr - Hazırda",
+        "jobTitle": "Frontend Developer",
+        "company": "M.İ.T Karyera Mərkəzi",
+        "year": "İyun 2026 - İyul 2026",
         "responsibilities": [
-          "Next.js və WebSocket Fullstack web sayt",
-          "Sensorların inteqrasiyası",
-          "İnkubasiya qalibi"
+          "React.js və JavaScript əsaslı interfeyslərin qurulması",
+          "Tətbiqlərin optimallaşdırılması və responsiv dizayn"
         ]
       },
       {
-        "jobTitle": "4SİM Azərbaycan",
-        "company": "Frontend Team Lead",
-        "year": "Avqust - Noyabr 2025",
+        "jobTitle": "Web & React Native Developer",
+        "company": "Avestat — Startup",
+        "year": "Mart 2026 - İyul 2026",
         "responsibilities": [
-          "React",
-          "Frontend Developer",
-          "Komanda Rəhbəri"
+          "Avestat.com veb və mobil platformalarının inkişafı",
+          "React və React Native texnologiyaları",
+          "Xidmət marketplace arxitekturası"
         ]
       }
     ]
@@ -53,9 +67,14 @@
   "en": {
     "education": [
       {
-        "degree": "Azerbaijan University of Architecture and Construction",
-        "institution": "Information Security",
-        "year": "2022 - 2026"
+        "degree": "Baku Higher Oil School",
+        "institution": "Project Management",
+        "year": "2026 - 2028"
+      },
+      {
+        "degree": "Div Academy",
+        "institution": "CyberSecurity",
+        "year": "2025 - 2026"
       },
       {
         "degree": "Code Academy",
@@ -63,40 +82,49 @@
         "year": "2024 - 2025"
       },
       {
-        "degree": "Div Academy",
-        "institution": "Kiber Təhlükəsizlik",
-        "year": "2025 - 2026"
+        "degree": "Azerbaijan University of Architecture and Construction",
+        "institution": "Cyber Security (Bachelor's Degree)",
+        "year": "2022 - 2026"
       }
     ],
     "workExperience": [
       {
-        "jobTitle": "Founder & Lead Developer",
+        "jobTitle": "CIO | Startup",
+        "company": "ConTheron",
+        "year": "November 2025 - August 2026",
+        "responsibilities": [
+          "Real-time worker monitoring & sensor integration",
+          "Full-Stack platform with Next.js and WebSockets",
+          "Incubation program winner"
+        ]
+      },
+      {
+        "jobTitle": "Founder & CEO",
         "company": "MasterUni",
-        "year": "June - Present",
+        "year": "July 2025 - August 2026",
         "responsibilities": [
-          "Startap",
-          "Educational Platform",
-          "Full-Stack Website"
+          "University admission and major selection platform",
+          "Score analysis and admission predictor",
+          "Full-Stack architecture and management"
         ]
       },
       {
-        "jobTitle": "CİO & Full-Stack Web Developer",
-        "company": "Contheron",
-        "year": "November - Present",
+        "jobTitle": "Frontend Developer",
+        "company": "M.İ.T Career Center",
+        "year": "June 2026 - July 2026",
         "responsibilities": [
-          "Next.js and WebSocket Fullstack web site",
-          "Sensor integration",
-          "Incubation winner"
+          "Building UI with React.js and JavaScript",
+          "Web application optimization and responsive design"
         ]
       },
       {
-        "jobTitle": "Frontend Team Lead",
-        "company": "C4İR Azerbaijan",
-        "year": "August - November 2025",
+        "jobTitle": "Web & React Native Developer",
+        "company": "Avestat — Startup",
+        "year": "March 2026 - July 2026",
         "responsibilities": [
-          "React",
-          "Frontend Developer",
-          "Team Lead"
+          "Development of Avestat.com web and mobile platforms",
+          "React and React Native technologies",
+          "Service marketplace architecture"
         ]
       }
     ]
