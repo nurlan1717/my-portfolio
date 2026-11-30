@@ -140,6 +140,36 @@
           "componentName": "AvestatContent",
           "isFocus": false,
           "isActive": false
+        },
+        {
+          "name": "Kheyirli",
+          "icon": "projects/folder-techguard-icon.ico",
+          "title": {
+            "en": "Kheyirli - Managed Recommerce Marketplace with Physical Inspection and Dynamic 48-Hour Pricing",
+            "az": "Kheyirli - Fiziki Ekspertiza və Dinamik Qiymət Mexanizmli İdarə Olunan İkinci Əl Bazar Platforması"
+          },
+          "date": {
+            "en": "November 2026",
+            "az": "Noyabr 2026"
+          },
+          "componentName": "KheyirliContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Korhan Coffee",
+          "icon": "projects/folder-techguard-icon.ico",
+          "title": {
+            "en": "Korhan Coffee - Premium Specialty Coffee Experience & Digital Menu Platform",
+            "az": "Korhan Coffee - Premium Specialty Qəhvə Təcrübəsi və Rəqəmsal Menyu Platforması"
+          },
+          "date": {
+            "en": "September 30 – October 4, 2026",
+            "az": "30 Sentyabr – 4 Oktyabr 2026"
+          },
+          "componentName": "KorhanContent",
+          "isFocus": false,
+          "isActive": false
         }
       ]
     }

@@ -14,6 +14,8 @@ import CpyContent from '@/components/Windows/MyProjects/CpyContent.vue'
 import TechguardContent from '@/components/Windows/MyProjects/TechguardContent.vue'
 import ContheronContent from '@/components/Windows/MyProjects/ContheronContent.vue'
 import AvestatContent from '@/components/Windows/MyProjects/AvestatContent.vue'
+import KheyirliContent from '@/components/Windows/MyProjects/KheyirliContent.vue'
+import KorhanContent from '@/components/Windows/MyProjects/KorhanContent.vue'
 
 const props = defineProps({
   leftMenuType: String
@@ -84,7 +86,9 @@ const componentMap = {
   CpyContent,
   TechguardContent,
   ContheronContent,
-  AvestatContent
+  AvestatContent,
+  KheyirliContent,
+  KorhanContent
 }
 
 // Computed property that returns the component object based on the componentName of the selected project
